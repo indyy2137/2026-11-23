@@ -71,6 +71,8 @@ public class SummaryActivity extends AppCompatActivity {
         Toolbar toolbar = this.findViewById(R.id.toolbar);
         this.setSupportActionBar(toolbar);
         Objects.requireNonNull(this.getSupportActionBar()).setDisplayHomeAsUpEnabled(true);
+
+        this.setTitle(this.getString(R.string.titleSummary, summary.getIntExtra(MainActivity.EXTRA_AMOUNT, 0)));
     }
 
     private void undoSubmit() {

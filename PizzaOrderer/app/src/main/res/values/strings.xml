@@ -60,6 +60,6 @@
     <string name="actionShare">Udostępnij</string>
     <string name="actionClear">Wyczyść</string>
     <string name="actionAbout">O aplikacji</string>
-    <string name="titleSummary">Zamuwiłeś picce</string>
+    <string name="titleSummary">Zamuwiłeś picce w ilości %1$d</string>
     <string name="titleMain">Zamuf picce</string>
 </resources>
