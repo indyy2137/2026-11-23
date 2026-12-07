@@ -1,6 +1,7 @@
 package dev.indy.aplikacja;
 
 import android.annotation.SuppressLint;
+import android.app.AlertDialog;
 import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
@@ -79,6 +80,9 @@ public class MainActivity extends AppCompatActivity {
         } else if(id == R.id.actionClear) {
             this.clear();
             return true;
+        } else if(id == R.id.actionDefault) {
+            this.restoreDefault();
+            return true;
         } else if(id == R.id.actionAbout) {
             this.about();
             return true;
@@ -110,6 +114,19 @@ public class MainActivity extends AppCompatActivity {
 
     private void clear() {
         this._etMessage.setText("");
+    }
+
+    private void restoreDefault() {
+        new AlertDialog.Builder(this)
+            .setTitle(R.string.defaultConfirmTitle)
+            .setMessage(R.string.defaultConfirmMessage)
+            .setPositiveButton(R.string.yesDefault, (dialog, which) -> {
+                for(Switch sw : this._switches)
+                    sw.setChecked(false);
+
+                this.updateSettings();
+            }).setNegativeButton(R.string.cancel, null)
+            .show();
     }
 
     private void about() {

@@ -13,6 +13,11 @@
         android:title="@string/actionClear"
         app:showAsAction="never" />
     <item
+        android:id="@+id/actionDefault"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel"
+        android:title="@string/actionDefault"
+        app:showAsAction="never" />
+    <item
         android:id="@+id/actionAbout"
         android:icon="@android:drawable/ic_dialog_info"
         android:title="@string/actionAbout"

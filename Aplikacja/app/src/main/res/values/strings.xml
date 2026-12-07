@@ -2,6 +2,7 @@
     <string name="app_name">Aplikacja</string>
     <string name="actionShare">Udostępnij</string>
     <string name="actionClear">Wyczyść</string>
+    <string name="actionDefault">Pszyfruć domyślne</string>
     <string name="actionAbout">O aplikacji</string>
     <string name="hintMessage">Wprowadz tekst</string>
     <string name="tvAbout">To jest aplikacja, ktora nie ma absolutnie żadnego celu</string>
@@ -11,4 +12,8 @@
     <string name="swDarkMode">Tryb Ciemny</string>
     <string name="swSound">Dźwięk</string>
     <string name="swAutoSave">Automatyczny Zapis</string>
+    <string name="defaultConfirmTitle">Przywróć domyślne</string>
+    <string name="defaultConfirmMessage">Chcesz przywrócić ustawienia domyślne?</string>
+    <string name="yesDefault">Tak, przywróć</string>
+    <string name="cancel">Anuluj</string>
 </resources>
