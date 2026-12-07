@@ -52,3 +52,21 @@ potwierdzeniu w `AlertDialog` ustawia wszystkie przełączniki w stan wyjściowy
 Na razie ustawienia **znikają po zamknięciu aplikacji** – to normalne
 i naprawimy to na zajęciach o zapisie danych. Napisz w `README.md`, dlaczego
 tak się dzieje.
+
+
+# Zadanie 4 – `[bez AI]`
+
+Bez agenta i bez czatu, wyłącznie ten materiał i dokumentacja.
+
+Napisz aplikację **„Licznik z paskiem"**:
+
+- `Toolbar` z tytułem „Licznik",
+- duża liczba na środku ekranu,
+- menu z trzema pozycjami: **„+1"** i **„−1"** jako ikony na pasku
+  (`showAsAction="always"`) oraz **„Zeruj"** pod trzema kropkami,
+- „Zeruj" pyta o potwierdzenie w `AlertDialog`,
+- tytuł paska zmienia się na „Licznik: N" przy każdej zmianie wartości,
+- licznik nie schodzi poniżej zera – przy próbie `Toast`.
+
+Commit z prefiksem `[bez AI]`. Na następnych zajęciach opowiadasz,
+co było trudniejsze: menu czy zmiana tytułu paska.
