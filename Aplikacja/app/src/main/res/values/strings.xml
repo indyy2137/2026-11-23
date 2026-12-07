@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Aplikacja</string>
+    <string name="actionShare">Udostępnij</string>
+    <string name="actionClear">Wyczyść</string>
+    <string name="actionAbout">O aplikacji</string>
+    <string name="hintMessage">Wprowadz tekst</string>
+    <string name="tvAbout">To jest aplikacja, ktora nie ma absolutnie żadnego celu</string>
+    <string name="navForm">Formularz</string>
+    <string name="navSettings">Ustawienia</string>
+    <string name="tvSettings">Powinny być ustawienia tu, ale nie ma</string>
+</resources>

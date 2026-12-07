@@ -1,0 +1,38 @@
+# Zadanie 1 – pasek, menu i nawigacja dolna
+
+Zbuduj aplikację z rozdziału 10. Oddajesz w pięciu commitach:
+
+1. `chore: motyw NoActionBar i Toolbar w ukladzie`
+2. `feat: menu opcji z trzema pozycjami`
+3. `feat: obsluga pozycji menu`
+4. `feat: ekran O aplikacji ze strzalka powrotu`
+5. `feat: nawigacja dolna z dwiema sekcjami`
+
+W `README.md` odpowiedz na dwa pytania:
+
+- **Co się stanie, jeśli w `menu_main.xml` zamienisz `app:showAsAction`
+  na `android:showAsAction`?** Sprawdź w praktyce, nie zgaduj.
+- **Dlaczego ostatnia linia `onOptionsItemSelected` to
+  `return super.onOptionsItemSelected(item)`, a nie `return false`?**
+
+
+# Zadanie 2 – pasek we własnej aplikacji
+
+Weź **swoją aplikację dwuekranową z poprzednich zajęć** i dodaj do niej
+pełną nawigację.
+
+**Wymagania:**
+
+1. `Toolbar` na **obu** ekranach, każdy z własnym tytułem.
+2. Menu opcji na ekranie głównym: **minimum trzy pozycje**, w tym
+   co najmniej jedna z ikoną i `showAsAction="ifRoom"`.
+3. Ikony utworzone przez **Vector Asset**, nie pobrane z internetu.
+4. Strzałka powrotu na ekranie podrzędnym, działająca.
+5. Jedna pozycja menu otwiera **nowy ekran** „O aplikacji",
+   jedna wykonuje **czynność** na bieżącym ekranie, jedna uruchamia
+   **intencję niejawną**.
+6. Tytuł ekranu podrzędnego ustawiony z kodu i **zawierający dane**
+   przekazane z pierwszego ekranu – na przykład „Zamówienie: pizza".
+
+**O co zapytam:** czym różni się `ActionBar` od `Toolbar` i skąd wiesz,
+który masz w swoim projekcie.
