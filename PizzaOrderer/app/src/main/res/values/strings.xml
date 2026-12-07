@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">PizzaOrderer</string>
+    <string name="tvPizzaSize">Rozmiar pizzy</string>
+    <string name="rdPizzaSizeSmall">Mała (Ø 25 cm)</string>
+    <string name="rdPizzaSizeMedium">Średnia (Ø 35 cm)</string>
+    <string name="rdPizzaSizeLarge">Duża (Ø 45 cm)</string>
+    <string name="rdPizzaSizeLargeWChuj">Duża w ch*j (Ø 60 cm)</string>
+    <string name="tvPizzaToppings">Dodatki</string>
+    <string name="cbToppingTomatoSauce">Sos pomnidorowy</string>
+    <string name="cbToppingCheese">Syr</string>
+    <string name="tvPizzaToppingsMeat">Miemsne</string>
+    <string name="cbToppingHam">Szymka</string>
+    <string name="cbToppingSalami">Salami</string>
+    <string name="cbToppingBacon">Zboczek</string>
+    <string name="cbToppingChicken">Kurczok</string>
+    <string name="tvPizzaToppingsVegetable">Ważywa</string>
+    <string name="cbToppingCorn">Dziki Kurkurydz</string>
+    <string name="cbToppingOnion">Cipolla</string>
+    <string name="cbToppingShrooms">Piecz Arka</string>
+    <string name="cbToppingHawking">Stiwen Hołking</string>
+    <string name="tvPizzaAmount">Ilość</string>
+    <string name="cbPizzaForKruk">Dodatkowa pizza dla Kruka</string>
+    <string name="tvAddress">Adres dostawy</string>
+    <string name="etAddress">Podaj adres dostawy</string>
+    <string name="btnOrder">Zamuf Picce</string>
+    <string name="btnClear">Wyczyść formularz</string>
+    <string name="btnOrderAgain">Złóż zamówienie ponownie</string>
+    <string name="btnBack">Powrut</string>
+    <string name="btnAbout">O aplikacji</string>
+    <string name="btnCall">Zadzwoń do pizzerii</string>
+    <string name="formatResult">Zamowiono %1$sx %2$s pizza z dodatkami: %3$s na adres %4$s</string>
+    <string name="errorPizzaSize">Wybierz rozmiar pizzy</string>
+    <string name="errorAmount">Wybierz ilość pizzy</string>
+    <string name="errorAddress">Podaj adres dostawy</string>
+    <string name="errorNoApp">Nie znaleziono odpowiedniej aplikacji</string>
+    <string name="submitConfirmTitle">Złożyć zamówienie?</string>
+    <string name="submitConfirmMessage">Sprawdź dane przed złożeniem zamówienia. Tej operacji nie da się cofnąć.</string>
+    <string name="yesSubmit">Tak, wyślij</string>
+    <string name="clearConfirmTitle">Wyczyścić formularz?</string>
+    <string name="clearConfirmMessage">Czy na pewno chcesz wyczyścić formularz?</string>
+    <string name="yesClear">Tak, wyczyść</string>
+    <string name="cancel">Anuluj</string>
+    <string name="orderPlaced">Złożono zamówienie</string>
+    <string name="formCleared">Wyczyszczono formularz</string>
+    <string name="undo">Cofnij</string>
+    <string name="yes">tak</string>
+    <string name="no">nie</string>
+
+    <string name="tvSummaryLabel">Pomyślnie złożono zamówienie!</string>
+    <string name="formatSummarySize">Rozmiar: %1$s</string>
+    <string name="formatSummaryToppings">Dodatki: \n%1$s</string>
+    <string name="formatSummaryTopping"> - %1$s</string>
+    <string name="formatSummaryAmount">Ilość: %1$d</string>
+    <string name="formatSummaryPizzaForKruk">Pizza dla kruka: %1$s</string>
+    <string name="formatSummaryAddress">Adres dostawy: %1$s</string>
+
+    <string name="phoneNumber">+48 213 769 420</string>
+
+    <string name="tvAbout">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+</resources>
