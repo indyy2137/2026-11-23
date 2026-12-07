@@ -73,27 +73,6 @@ public class SummaryActivity extends AppCompatActivity {
         Objects.requireNonNull(this.getSupportActionBar()).setDisplayHomeAsUpEnabled(true);
     }
 
-    @Override
-    public boolean onCreateOptionsMenu(Menu menu) {
-        this.getMenuInflater().inflate(R.menu.menu_main, menu);
-        return true;
-    }
-
-    @Override
-    public boolean onOptionsItemSelected(@NonNull MenuItem item) {
-        int id = item.getItemId();
-
-        if(id == R.id.actionShare) {
-            return true;
-        } else if(id == R.id.actionAbout) {
-            return true;
-        } else if(id == R.id.actionClear) {
-            return true;
-        }
-
-        return super.onOptionsItemSelected(item);
-    }
-
     private void undoSubmit() {
         this.setResult(RESULT_CANCELED);
         this.finish();

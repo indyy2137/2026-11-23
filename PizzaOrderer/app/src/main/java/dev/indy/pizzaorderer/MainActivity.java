@@ -49,8 +49,7 @@ public class MainActivity extends AppCompatActivity {
     private TextView _tvPizzaAmountValue;
     private CheckBox _cbPizzaForKruk;
     private EditText _etAddress;
-    private Button _btnOrder, _btnClear;
-    private FloatingActionButton _btnAbout;
+    private Button _btnOrder;
 
     private Map<Integer, Boolean> _toppings;
 
@@ -76,8 +75,6 @@ public class MainActivity extends AppCompatActivity {
         this._cbPizzaForKruk = this.findViewById(R.id.cbPizzaForKruk);
         this._etAddress = this.findViewById(R.id.etAddress);
         this._btnOrder = this.findViewById(R.id.btnOrder);
-        this._btnClear = this.findViewById(R.id.btnClear);
-        this._btnAbout = this.findViewById(R.id.btnAbout);
 
         this._toppings = new HashMap<>(Map.of(
             R.id.cbToppingTomatoSauce, true,
@@ -113,10 +110,13 @@ public class MainActivity extends AppCompatActivity {
         int id = item.getItemId();
 
         if(id == R.id.actionShare) {
+            this.share();
             return true;
         } else if(id == R.id.actionAbout) {
+            this.goToAbout();
             return true;
         } else if(id == R.id.actionClear) {
+            this.askForClearConfirmation();
             return true;
         }
 
@@ -139,8 +139,6 @@ public class MainActivity extends AppCompatActivity {
 
         this._cbPizzaForKruk.setOnCheckedChangeListener((v, b) -> this._btnOrder.setEnabled(b));
         this._btnOrder.setOnClickListener(v -> this.validate());
-        this._btnClear.setOnClickListener(v -> this.askForClearConfirmation());
-        this._btnAbout.setOnClickListener(v -> this.goToAbout());
     }
 
     private void validate() {
@@ -198,6 +196,14 @@ public class MainActivity extends AppCompatActivity {
         summary.putExtra(EXTRA_ADDRESS, this._etAddress.getText().toString());
 
         this._activityLauncher.launch(summary);
+    }
+
+    private void share() {
+        Intent intent = new Intent(Intent.ACTION_SEND);
+        intent.setType("text/plain");
+        intent.putExtra(Intent.EXTRA_TEXT, "Zamawiam picce w tej super aplikacji!!1!1");
+
+        this.startActivity(intent);
     }
 
     private void clear() {
