@@ -1,5 +1,6 @@
 package dev.indy.aplikacja;
 
+import android.annotation.SuppressLint;
 import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
@@ -7,6 +8,8 @@ import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
 import android.widget.EditText;
+import android.widget.Switch;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.annotation.NonNull;
@@ -22,6 +25,8 @@ import java.util.Map;
 public class MainActivity extends AppCompatActivity {
 
     private EditText _etMessage;
+    private TextView _tvSettings;
+    private Switch[] _switches;
 
     private Map<Integer, Integer> _sections;
 
@@ -37,14 +42,25 @@ public class MainActivity extends AppCompatActivity {
         });
 
         this._etMessage = this.findViewById(R.id.etMessage);
+        this._tvSettings = this.findViewById(R.id.tvSettings);
+
         this._sections = Map.of(
             R.id.navForm, R.id.layoutForm,
             R.id.navSettings, R.id.layoutSettings
         );
+        this._switches = new Switch[] {
+            this.findViewById(R.id.swNotifications),
+            this.findViewById( R.id.swDarkMode),
+            this.findViewById(R.id.swSound),
+            this.findViewById(R.id.swAutoSave)
+        };
+
+        for(Switch sw : this._switches) sw.setOnClickListener(v -> this.updateSettings());
 
         this.setSupportActionBar(this.findViewById(R.id.toolbar));
-
         this.setUpBottomNavigation();
+
+        this.updateSettings();
     }
 
     @Override
@@ -74,6 +90,14 @@ public class MainActivity extends AppCompatActivity {
     private void setUpBottomNavigation() {
         BottomNavigationView nav = this.findViewById(R.id.bottomNavigationView);
         nav.setOnItemSelectedListener(item -> this.showSection(item.getItemId()));
+    }
+
+    private void updateSettings() {
+        StringBuilder settings = new StringBuilder();
+        for(Switch sw : this._switches)
+            settings.append(String.format("%s: %s\n", sw.getText().toString(), sw.isChecked() ? "ON" : "OFF"));
+
+        this._tvSettings.setText(settings.toString());
     }
 
     private void share() {

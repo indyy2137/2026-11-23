@@ -36,3 +36,19 @@ pełną nawigację.
 
 **O co zapytam:** czym różni się `ActionBar` od `Toolbar` i skąd wiesz,
 który masz w swoim projekcie.
+
+
+# Zadanie 3 – ekran ustawień
+
+Rozbuduj sekcję ustawień z nawigacji dolnej o **cztery** przełączniki:
+powiadomienia, tryb ciemny, dźwięk, automatyczny zapis.
+
+Pod nimi umieść `TextView` pokazujący na bieżąco, które opcje są włączone –
+aktualizowany przy każdej zmianie, bez żadnego przycisku.
+
+Dołóż do menu paska górnego pozycję **„Przywróć domyślne"**, która po
+potwierdzeniu w `AlertDialog` ustawia wszystkie przełączniki w stan wyjściowy.
+
+Na razie ustawienia **znikają po zamknięciu aplikacji** – to normalne
+i naprawimy to na zajęciach o zapisie danych. Napisz w `README.md`, dlaczego
+tak się dzieje.

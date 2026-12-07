@@ -7,5 +7,8 @@
     <string name="tvAbout">To jest aplikacja, ktora nie ma absolutnie żadnego celu</string>
     <string name="navForm">Formularz</string>
     <string name="navSettings">Ustawienia</string>
-    <string name="tvSettings">Powinny być ustawienia tu, ale nie ma</string>
+    <string name="swNotifications">Powiadomienia</string>
+    <string name="swDarkMode">Tryb Ciemny</string>
+    <string name="swSound">Dźwięk</string>
+    <string name="swAutoSave">Automatyczny Zapis</string>
 </resources>
