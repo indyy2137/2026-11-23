@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/actionShare"
+        android:icon="@android:drawable/ic_menu_share"
+        android:title="@string/actionShare"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/actionClear"
+        android:title="@string/actionClear"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/actionAbout"
+        android:title="@string/actionAbout"
+        app:showAsAction="never" />
+
+</menu>
