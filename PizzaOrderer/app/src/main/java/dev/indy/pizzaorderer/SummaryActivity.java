@@ -4,11 +4,15 @@ import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.Toolbar;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
@@ -63,6 +67,31 @@ public class SummaryActivity extends AppCompatActivity {
 
         this.findViewById(R.id.btnOrderAgain).setOnClickListener(v -> this.goBack());
         this.findViewById(R.id.btnCall).setOnClickListener(v -> this.call());
+
+        Toolbar toolbar = this.findViewById(R.id.toolbar);
+        this.setSupportActionBar(toolbar);
+        Objects.requireNonNull(this.getSupportActionBar()).setDisplayHomeAsUpEnabled(true);
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        this.getMenuInflater().inflate(R.menu.menu_main, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(@NonNull MenuItem item) {
+        int id = item.getItemId();
+
+        if(id == R.id.actionShare) {
+            return true;
+        } else if(id == R.id.actionAbout) {
+            return true;
+        } else if(id == R.id.actionClear) {
+            return true;
+        }
+
+        return super.onOptionsItemSelected(item);
     }
 
     private void undoSubmit() {

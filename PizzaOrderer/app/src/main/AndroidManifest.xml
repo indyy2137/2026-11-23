@@ -13,6 +13,7 @@
         android:theme="@style/Theme.PizzaOrderer">
         <activity
             android:name=".MainActivity"
+            android:label="@string/titleMain"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -23,6 +24,7 @@
         </activity>
         <activity
             android:name=".SummaryActivity"
+            android:label="@string/titleSummary"
             android:exported="false"
             android:parentActivityName=".MainActivity"
             android:windowSoftInputMode="adjustResize" />
