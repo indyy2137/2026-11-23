@@ -3,4 +3,11 @@
     <string name="actionSubtract">-1</string>
     <string name="actionAdd">+1</string>
     <string name="actionReset">Zeruj</string>
+
+    <string name="resetConfirmTitle">Resetuj licznik</string>
+    <string name="resetConfirmMessage">Czy na pewno chcesz zresetować licznik?</string>
+    <string name="yesReset">Tak, zresetuj</string>
+    <string name="cancel">Anuluj</string>
+
+    <string name="errorNegative">Nie możesz zejść poniżej zera</string>
 </resources>

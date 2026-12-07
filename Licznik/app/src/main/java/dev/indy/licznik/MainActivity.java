@@ -1,9 +1,11 @@
 package dev.indy.licznik;
 
+import android.app.AlertDialog;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.annotation.NonNull;
@@ -53,7 +55,7 @@ public class MainActivity extends AppCompatActivity {
             this.increment();
             return true;
         } else if(id == R.id.actionReset) {
-            this.reset();
+            this.askForResetConfirmation();
             return true;
         }
 
@@ -65,7 +67,10 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void decrement() {
-        this._tvCounter.setText(String.valueOf(this.getCurrent() - 1));
+        int curr = this.getCurrent();
+
+        if(curr > 0) this._tvCounter.setText(String.valueOf(curr - 1));
+        else Toast.makeText(this, this.getString(R.string.errorNegative), Toast.LENGTH_SHORT).show();
     }
 
     private void increment() {
@@ -74,5 +79,14 @@ public class MainActivity extends AppCompatActivity {
 
     private void reset() {
         this._tvCounter.setText("0");
+    }
+
+    private void askForResetConfirmation() {
+        new AlertDialog.Builder(this)
+            .setTitle(R.string.resetConfirmTitle)
+            .setMessage(R.string.resetConfirmMessage)
+            .setPositiveButton(R.string.yesReset, (d, i) -> this.reset())
+            .setNegativeButton(R.string.cancel, null)
+            .show();
     }
 }
